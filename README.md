@@ -1,4 +1,4 @@
-![BRUCE: Robot que detecta obstáculos](banner.webp)
+![BRUCE: Robot que detecta obstáculos](https://raw.githubusercontent.com/zonfriq/zonfriq/d0674320baa77bd6dd269ae9efeffa39ccdb4d64/docs/portadas/bruce.webp)
 
 # BRUCE
 
